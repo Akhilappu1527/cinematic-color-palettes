@@ -20,6 +20,25 @@ never pure red text on red art, never black text on dark art.
 Machine-readable data: [palettes.json](palettes.json).
 Companion to [cinematic-poster-video-editing](https://github.com/Akhilappu1527/cinematic-poster-video-editing).
 
+## Use in CSS
+
+Save [palettes.css](palettes.css) next to your HTML and load it with:
+
+```html
+<link rel="stylesheet" href="palettes.css">
+```
+
+Each custom property is named `--<palette>-<number>`, starting at 1 in the
+same order as that palette in `palettes.json`. For example, use the fourth
+Red Sun colour as a background and the fifth for text:
+
+```css
+.red-sun-card {
+  background-color: var(--red-sun-4);
+  color: var(--red-sun-5);
+}
+```
+
 ## Verify your export
 
 Install the checker dependency and run the quality gates:
