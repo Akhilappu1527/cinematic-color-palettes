@@ -1,5 +1,7 @@
 # Cinematic Color Palettes
 
+[हिन्दी](README.hi.md)
+
 Ready-to-use colour palettes for dark fantasy posters and video grades, with hex
 codes, usage ratios and text-colour guidance. Built around a red-sun signature
 style: deep reds, warm ivory type, soft gold accents.
