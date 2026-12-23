@@ -1,0 +1,27 @@
+/* Generated from palettes.json. Numbers follow each palette's color order. */
+:root {
+  --red-sun-1: #7A0E12;
+  --red-sun-2: #C1272D;
+  --red-sun-3: #E4572E;
+  --red-sun-4: #14100F;
+  --red-sun-5: #F5EFE0;
+  --red-sun-6: #D9B36A;
+
+  --ashen-kingdom-1: #8A8D91;
+  --ashen-kingdom-2: #3C4048;
+  --ashen-kingdom-3: #2E4057;
+  --ashen-kingdom-4: #E8E0CC;
+  --ashen-kingdom-5: #8E2A32;
+
+  --golden-door-1: #0D0B09;
+  --golden-door-2: #E3B341;
+  --golden-door-3: #B97A2B;
+  --golden-door-4: #6E1423;
+  --golden-door-5: #F7F1DF;
+
+  --monk-dawn-1: #D96C27;
+  --monk-dawn-2: #C9D2DC;
+  --monk-dawn-3: #A31621;
+  --monk-dawn-4: #1E2A26;
+  --monk-dawn-5: #D9B36A;
+}
