@@ -20,6 +20,17 @@ never pure red text on red art, never black text on dark art.
 Machine-readable data: [palettes.json](palettes.json).
 Companion to [cinematic-poster-video-editing](https://github.com/Akhilappu1527/cinematic-poster-video-editing).
 
+## Verify your export
+
+Install the checker dependency and run the quality gates:
+
+```bash
+pip install -r requirements.txt
+poster-check export.mp4 --loudness --motion
+```
+
+Details: [docs/using-poster-check.md](docs/using-poster-check.md).
+
 ## Licence
 
 MIT.
