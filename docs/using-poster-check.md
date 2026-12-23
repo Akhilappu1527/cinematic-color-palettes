@@ -1,7 +1,7 @@
 # Using poster-check with this repo
 
 This repo genuinely depends on
-[cinematic-poster-checker](https://github.com/Akhilappu1527/cinematic-poster-video-editing)
+[cinematic-poster-checker](https://pypi.org/project/cinematic-poster-checker/)
 (the `poster-check` CLI) to verify finished exports against quality gates
 (resolution, fps, duration, audio, loudness, near-still ratio).
 
@@ -11,9 +11,9 @@ This repo genuinely depends on
 pip install -r requirements.txt
 ```
 
-`requirements.txt` pins the checker to the `v0.1.0` release tag on GitHub.
-Once the checker is published on PyPI, this becomes
-`cinematic-poster-checker>=0.1.0`.
+`requirements.txt` installs
+[`cinematic-poster-checker>=0.1.0`](https://pypi.org/project/cinematic-poster-checker/)
+from PyPI.
 
 ## Check an export
 
