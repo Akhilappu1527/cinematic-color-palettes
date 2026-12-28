@@ -13,6 +13,7 @@ style: deep reds, warm ivory type, soft gold accents.
 - [Golden Door](palettes/golden-door.md) - divine light against darkness
 - [Monk Dawn](palettes/monk-dawn.md) - orange robe, snow, red sky
 - [Neon Noir](palettes/neon-noir.md) - neon-lit streets and deep urban shadows
+- [Emerald Forest](palettes/emerald-forest.md) - deep greens, mist and gold light
 
 ## Usage ratio
 
