@@ -13,6 +13,7 @@
 - [Ashen Kingdom](palettes/ashen-kingdom.md) — फीके रंगों वाले खंडहर और धुंध
 - [Golden Door](palettes/golden-door.md) — अँधेरे के बीच दिव्य प्रकाश
 - [Monk Dawn](palettes/monk-dawn.md) — नारंगी वस्त्र, बर्फ़ और लाल आसमान
+- [Neon Noir](palettes/neon-noir.md) — नीयॉन रोशनी वाली सड़कें और गहरी शहरी छायाएँ
 
 ## रंगों का अनुपात
 

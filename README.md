@@ -12,6 +12,7 @@ style: deep reds, warm ivory type, soft gold accents.
 - [Ashen Kingdom](palettes/ashen-kingdom.md) - desaturated ruin and fog
 - [Golden Door](palettes/golden-door.md) - divine light against darkness
 - [Monk Dawn](palettes/monk-dawn.md) - orange robe, snow, red sky
+- [Neon Noir](palettes/neon-noir.md) - neon-lit streets and deep urban shadows
 
 ## Usage ratio
 
