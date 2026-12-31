@@ -4,5 +4,7 @@
   "golden-door": ["#0D0B09", "#E3B341", "#B97A2B", "#6E1423", "#F7F1DF"],
   "monk-dawn": ["#D96C27", "#C9D2DC", "#A31621", "#1E2A26", "#D9B36A"],
   "neon-noir": ["#101019", "#29243D", "#00D9E8", "#F52B91", "#E7E4F0"],
-  "emerald-forest": ["#0C1A16", "#1B4332", "#2D6A4F", "#B7C4BC", "#D9B36A"]
+  "emerald-forest": ["#0C1A16", "#1B4332", "#2D6A4F", "#B7C4BC", "#D9B36A"],
+  "desert-sand": ["#2B2118", "#4A3426", "#A65A3A", "#C18A45", "#D8B98A", "#F2E6CE", "#7B8060"]
+
 }
